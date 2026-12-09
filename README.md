@@ -1,7 +1,7 @@
 # GAME_PROGRAM-EX--8
 ## Landscape Creation and Foliage in Unreal Engine
-## NAME : MOHAMED NIZAMUDDIN A
-## REG NO: 212224040194
+## NAME : VISHAL S B
+## REG NO: 212225220121
 ## Aim
 To create a landscape in Unreal Engine, apply a custom landscape material, and add foliage for realistic environment generation.
 
